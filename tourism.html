@@ -1,0 +1,146 @@
+<!DOCTYPE html>
+<html lang="fa" dir="rtl" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>خدمات گردشگری و ویزای توریستی | آژانس ستاره هفت گنج</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Vazirmatn:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          fontFamily: { sans: ['Vazirmatn', 'system-ui', 'sans-serif'] },
+          colors: {
+            brand: { 950: '#06152D', 900: '#0B234A', 800: '#10346B', 700: '#003399' },
+            skybrand: { 300: '#7DD3FC', 400: '#38BDF8', 500: '#00A3E0', 600: '#0284C7' },
+            gold: { 400: '#FBBF24', 500: '#F59E0B' }
+          }
+        }
+      }
+    }
+  </script>
+</head>
+<body class="bg-[#F5F8FC] text-slate-900 antialiased">
+
+  <!-- هدر یکپارچه -->
+  <header class="sticky top-0 z-40 bg-white/95 backdrop-blur-xl border-b border-slate-200/80 shadow-sm">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 flex items-center justify-between h-20">
+      <a href="index.html" class="flex items-center gap-2.5 shrink-0">
+        <img src="https://haftganj.com/wp-content/uploads/2026/02/cropped-haftganj-logo1.webp" alt="ستاره هفت گنج" class="h-10 w-auto object-contain" onerror="this.outerHTML='<span class=\'text-lg font-black text-brand-700\'>ستاره هفت گنج</span>'" />
+      </a>
+      <nav class="hidden xl:flex items-center gap-5 text-[13px] font-bold text-slate-700">
+        <a href="index.html" class="hover:text-brand-700">صفحه اصلی</a>
+        <div class="relative group">
+          <button type="button" class="inline-flex items-center gap-1 text-brand-700 py-2">
+            <span>خدمات ویزا</span>
+            <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7"/></svg>
+          </button>
+          <div class="invisible opacity-0 group-hover:visible group-hover:opacity-100 transition-all absolute right-0 top-full pt-2 w-64 z-50">
+            <div class="bg-white rounded-2xl shadow-2xl border border-slate-200 p-2 space-y-1">
+              <a href="tourism.html" class="flex flex-col p-3 rounded-xl bg-sky-50"><span class="text-xs font-black text-brand-900">خدمات گردشگری (توریستی)</span><span class="text-[10px] text-slate-500">صفحه فعلی</span></a>
+              <a href="family-visit.html" class="flex flex-col p-3 rounded-xl hover:bg-emerald-50"><span class="text-xs font-black text-brand-900">دیدار با عزیزان (خانواده)</span><span class="text-[10px] text-slate-500">دعوت‌نامه و سوپرویزا</span></a>
+              <a href="rejection.html" class="flex flex-col p-3 rounded-xl hover:bg-rose-50"><span class="text-xs font-black text-rose-700">بررسی تخصصی ریجکتی</span><span class="text-[10px] text-slate-500">بندهای ۱ تا ۱۳ و آپلود مدارک</span></a>
+            </div>
+          </div>
+        </div>
+        <a href="club.html" class="hover:text-brand-700">باشگاه هفت گنج</a>
+        <a href="portal.html" class="hover:text-brand-700">پنل مشتریان</a>
+      </nav>
+      <a href="tel:02188178219" class="px-4 py-2 rounded-xl bg-brand-700 text-white text-xs font-bold" dir="ltr">021-88178219</a>
+    </div>
+  </header>
+
+  <!-- هدر صفحه -->
+  <section class="bg-brand-900 text-white py-14">
+    <div class="max-w-5xl mx-auto px-4 sm:px-6 text-center space-y-4">
+      <span class="inline-block px-3 py-1 rounded-full bg-skybrand-500/20 text-skybrand-300 text-xs font-bold">دپارتمان سفر و گردشگری</span>
+      <h1 class="text-2xl sm:text-4xl font-black">خدمات تخصصی ویزای توریستی و گردشگری</h1>
+      <p class="text-xs sm:text-sm text-slate-300 max-w-2xl mx-auto leading-7">
+        ویژه متقاضیانی که قصد سفر تفریحی به اروپا (شینگن)، کانادا، انگلیس یا استرالیا را دارند و سابقه ریجکتی ندارند. از انتخاب کم‌ریسک‌ترین سفارت تا طراحی برنامه سفر واقعی کنار شما هستیم.
+      </p>
+    </div>
+  </section>
+
+  <main class="max-w-6xl mx-auto px-4 sm:px-6 py-12 space-y-12">
+    <!-- ۴ مقصد توریستی -->
+    <div class="grid sm:grid-cols-2 lg:grid-cols-4 gap-5">
+      <div class="bg-white rounded-3xl p-6 border border-slate-200 shadow-sm space-y-3">
+        <span class="inline-block px-2.5 py-1 rounded-full bg-blue-50 text-brand-700 text-[11px] font-bold">۲۹ کشور اروپا</span>
+        <h2 class="text-lg font-black text-brand-900">توریستی شینگن</h2>
+        <p class="text-xs text-slate-600 leading-6">فرانسه، ایتالیا، آلمان، اسپانیا و سوئیس؛ مشاوره انتخاب بهترین سفارت بر اساس سابقه سفر و وقت VFS/TLS.</p>
+        <div class="pt-3 border-t border-slate-100 text-xs font-black text-brand-700">خدمات آژانس: از ۱۹۰ یورو</div>
+      </div>
+
+      <div class="bg-white rounded-3xl p-6 border border-slate-200 shadow-sm space-y-3">
+        <span class="inline-block px-2.5 py-1 rounded-full bg-red-50 text-red-700 text-[11px] font-bold">مولتی ۵ ساله</span>
+        <h2 class="text-lg font-black text-brand-900">توریستی کانادا</h2>
+        <p class="text-xs text-slate-600 leading-6">اقدام انفرادی یا خانوادگی بدون نیاز به دعوت‌نامه، با تمرکز بر اثبات وابستگی‌های شغلی و ملکی در ایران.</p>
+        <div class="pt-3 border-t border-slate-100 text-xs font-black text-brand-700">خدمات آژانس: از ۲۵۰ یورو</div>
+      </div>
+
+      <div class="bg-white rounded-3xl p-6 border border-slate-200 shadow-sm space-y-3">
+        <span class="inline-block px-2.5 py-1 rounded-full bg-indigo-50 text-indigo-700 text-[11px] font-bold">۶ ماهه تا ۱۰ ساله</span>
+        <h2 class="text-lg font-black text-brand-900">توریستی انگلیس</h2>
+        <p class="text-xs text-slate-600 leading-6">چیدمان دقیق گردش حساب ۶ ماهه منطبق با درآمد و انجام انگشت‌نگاری در مرکز VFS تهران.</p>
+        <div class="pt-3 border-t border-slate-100 text-xs font-black text-brand-700">خدمات آژانس: از ۲۲۰ یورو</div>
+      </div>
+
+      <div class="bg-white rounded-3xl p-6 border border-slate-200 shadow-sm space-y-3">
+        <span class="inline-block px-2.5 py-1 rounded-full bg-sky-50 text-sky-800 text-[11px] font-bold">ساب‌کلاس ۶۰۰</span>
+        <h2 class="text-lg font-black text-brand-900">توریستی استرالیا</h2>
+        <p class="text-xs text-slate-600 leading-6">ثبت الکترونیکی کامل در سامانه ImmiAccount بدون نیاز به تحویل اصل پاسپورت و بیومتریک در تهران.</p>
+        <div class="pt-3 border-t border-slate-100 text-xs font-black text-brand-700">خدمات آژانس: از ۲۴۰ یورو</div>
+      </div>
+    </div>
+
+    <!-- مراحل و فرم درخواست مشاوره گردشگری -->
+    <div class="grid lg:grid-cols-12 gap-8 items-start">
+      <div class="lg:col-span-7 bg-white rounded-3xl p-7 border border-slate-200 shadow-sm space-y-5">
+        <h2 class="text-xl font-black text-brand-900">مراحل اقدام برای ویزای توریستی در هفت گنج</h2>
+        <div class="space-y-4 text-xs text-slate-600 leading-7">
+          <div class="p-4 rounded-2xl bg-slate-50 border border-slate-100"><strong class="text-brand-900">۱. ارزیابی اولیه رایگان:</strong> بررسی سابقه سفر، شرایط شغلی و میزان تمکن مالی برای انتخاب بهترین مقصد.</div>
+          <div class="p-4 rounded-2xl bg-slate-50 border border-slate-100"><strong class="text-brand-900">۲. چک‌لیست اختصاصی و ترجمه:</strong> ارائه لیست دقیق مدارک متناسب با شغل شما و بررسی کامل پیش از تحویل.</div>
+          <div class="p-4 rounded-2xl bg-slate-50 border border-slate-100"><strong class="text-brand-900">۳. طراحی برنامه سفر (Itinerary) و فرم‌ها:</strong> تنظیم برنامه سفر واقعی، رزروهای معتبر و تکمیل بی‌نقص فرم سفارت.</div>
+          <div class="p-4 rounded-2xl bg-slate-50 border border-slate-100"><strong class="text-brand-900">۴. وقت سفارت و پیگیری در پنل مشتریان:</strong> اخذ وقت انگشت‌نگاری و نمایش آنلاین مراحل تا دریافت پاسخ.</div>
+        </div>
+      </div>
+
+      <div class="lg:col-span-5 bg-white rounded-3xl p-7 border border-slate-200 shadow-xl">
+        <h3 class="text-lg font-black text-brand-900">درخواست مشاوره ویزای توریستی</h3>
+        <p class="text-xs text-slate-500 mt-1">اطلاعات را وارد کنید تا کارشناس دپارتمان گردشگری با شما تماس بگیرد.</p>
+
+        <form id="tourismForm" class="mt-5 space-y-3.5">
+          <input type="text" required placeholder="نام و نام خانوادگی" class="w-full rounded-xl border border-slate-200 bg-slate-50 px-3.5 py-2.5 text-xs focus:border-brand-700 focus:bg-white focus:outline-none">
+          <input type="tel" required placeholder="شماره تماس (0912...)" dir="ltr" class="w-full rounded-xl border border-slate-200 bg-slate-50 px-3.5 py-2.5 text-xs text-right focus:border-brand-700 focus:bg-white focus:outline-none">
+          <select class="w-full rounded-xl border border-slate-200 bg-slate-50 px-3.5 py-2.5 text-xs font-semibold">
+            <option>مقصد: ویزای شینگن (اروپا)</option>
+            <option>مقصد: ویزای کانادا</option>
+            <option>مقصد: ویزای انگلیس</option>
+            <option>مقصد: ویزای استرالیا</option>
+          </select>
+          <select class="w-full rounded-xl border border-slate-200 bg-slate-50 px-3.5 py-2.5 text-xs font-semibold">
+            <option>تعداد مسافران: ۱ نفر</option>
+            <option>تعداد مسافران: ۲ نفر (زوج / همراه)</option>
+            <option>تعداد مسافران: خانواده (۳ نفر و بیشتر)</option>
+          </select>
+          <button type="submit" class="w-full py-3.5 rounded-xl bg-brand-700 hover:bg-brand-800 text-white text-xs font-black transition">
+            ثبت درخواست مشاوره رایگان
+          </button>
+        </form>
+        <div id="tourismSuccess" class="hidden mt-4 p-4 rounded-2xl bg-emerald-50 border border-emerald-200 text-center text-xs font-bold text-emerald-800">
+          ✓ درخواست شما ثبت شد! کارشناس ویزای توریستی به‌زودی با شما تماس می‌گیرد.
+        </div>
+      </div>
+    </div>
+  </main>
+
+  <script>
+    document.getElementById('tourismForm').addEventListener('submit', (e) => {
+      e.preventDefault(); e.target.classList.add('hidden'); document.getElementById('tourismSuccess').classList.remove('hidden');
+    });
+  </script>
+</body>
+</html>
