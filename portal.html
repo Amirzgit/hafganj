@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="fa" dir="rtl" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>پنل اختصاصی مشتریان و پیگیری پرونده | ستاره هفت گنج</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Vazirmatn:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          fontFamily: { sans: ['Vazirmatn', 'system-ui', 'sans-serif'] },
+          colors: {
+            brand: { 950: '#06152D', 900: '#0B234A', 800: '#10346B', 700: '#003399' },
+            skybrand: { 300: '#7DD3FC', 400: '#38BDF8', 500: '#00A3E0', 600: '#0284C7' },
+          }
+        }
+      }
+    }
+  </script>
+</head>
+<body class="bg-[#F5F8FC] text-slate-900 antialiased">
+
+  <header class="sticky top-0 z-40 bg-white/95 backdrop-blur-xl border-b border-slate-200/80 shadow-sm">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 flex items-center justify-between h-20">
+      <a href="index.html" class="flex items-center gap-2.5 shrink-0">
+        <img src="https://haftganj.com/wp-content/uploads/2026/02/cropped-haftganj-logo1.webp" alt="ستاره هفت گنج" class="h-10 w-auto object-contain" onerror="this.outerHTML='<span class=\'text-lg font-black text-brand-700\'>ستاره هفت گنج</span>'" />
+      </a>
+      <nav class="hidden md:flex items-center gap-6 text-[13px] font-bold text-slate-700">
+        <a href="index.html" class="hover:text-brand-700">صفحه اصلی</a>
+        <a href="rejection.html" class="hover:text-brand-700">بررسی ریجکتی</a>
+        <a href="club.html" class="hover:text-brand-700">باشگاه هفت گنج</a>
+        <a href="portal.html" class="text-brand-700 border-b-2 border-brand-700 pb-1">پنل مشتریان</a>
+      </nav>
+      <a href="tel:02188178219" class="px-4 py-2 rounded-xl bg-brand-700 text-white text-xs font-bold" dir="ltr">021-88178219</a>
+    </div>
+  </header>
+
+  <main class="max-w-4xl mx-auto px-4 sm:px-6 py-12 lg:py-16">
+    <div class="text-center max-w-2xl mx-auto mb-10">
+      <span class="px-3 py-1 rounded-full bg-emerald-100 text-emerald-700 text-xs font-extrabold">پیشنمایش پنل اختصاصی مشتریان</span>
+      <h1 class="text-2xl sm:text-3xl font-black text-brand-900 mt-3">پیگیری آنلاین وضعیت پرونده ویزا</h1>
+      <p class="text-xs sm:text-sm text-slate-600 mt-2">با وارد کردن کد رهگیری پرونده، مرحله فعلی مدارک و وضعیت اقدام خود را به‌صورت لحظه‌ای مشاهده کنید.</p>
+    </div>
+
+    <div class="bg-white rounded-[28px] p-6 sm:p-8 border border-slate-200 shadow-xl space-y-6">
+      <div class="flex flex-col sm:flex-row gap-3 pb-5 border-b border-slate-100">
+        <div class="flex-1">
+          <label class="block text-[11px] font-bold text-slate-500 mb-1">کد رهگیری پرونده (نمونه تستی: <span class="font-mono text-brand-700">HG-1405-101</span>)</label>
+          <input id="codeInput" type="text" value="HG-1405-101" dir="ltr" class="w-full rounded-xl border border-slate-200 bg-slate-50 px-4 py-2.5 text-sm font-mono font-bold text-right focus:border-brand-700 focus:outline-none">
+        </div>
+        <button type="button" onclick="showStatus()" class="sm:mt-5 px-6 py-2.5 rounded-xl bg-brand-700 hover:bg-brand-800 text-white text-xs font-black transition whitespace-nowrap">
+          استعلام وضعیت
+        </button>
+      </div>
+
+      <div id="statusBox" class="space-y-6">
+        <div class="flex flex-wrap items-center justify-between gap-3 p-4 rounded-2xl bg-slate-50 border border-slate-200">
+          <div>
+            <div class="text-[11px] text-slate-500">پرونده نمونه (متصل به CRM در نسخه نهایی)</div>
+            <div class="text-sm font-black text-brand-900 mt-0.5">آقای علیرضا رضایی — ویزای شینگن فرانسه</div>
+          </div>
+          <span class="px-3 py-1 rounded-full bg-sky-100 text-brand-700 text-xs font-extrabold">پیشرفت پرونده: ۶۵٪</span>
+        </div>
+
+        <div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-3">
+          <div class="p-4 rounded-2xl bg-emerald-50 border border-emerald-200 flex items-start gap-3">
+            <span class="w-6 h-6 rounded-full bg-emerald-600 text-white text-xs font-bold flex items-center justify-center shrink-0">✓</span>
+            <div><div class="text-xs font-black text-emerald-900">۱. عقد قرارداد و تشکیل پرونده</div><div class="text-[10px] text-emerald-700 mt-0.5">تکمیل شده — ۱۲ آذر ۱۴۰۵</div></div>
+          </div>
+          <div class="p-4 rounded-2xl bg-emerald-50 border border-emerald-200 flex items-start gap-3">
+            <span class="w-6 h-6 rounded-full bg-emerald-600 text-white text-xs font-bold flex items-center justify-center shrink-0">✓</span>
+            <div><div class="text-xs font-black text-emerald-900">۲. دریافت مدارک از مشتری</div><div class="text-[10px] text-emerald-700 mt-0.5">تکمیل شده — ۱۵ آذر ۱۴۰۵</div></div>
+          </div>
+          <div class="p-4 rounded-2xl bg-emerald-50 border border-emerald-200 flex items-start gap-3">
+            <span class="w-6 h-6 rounded-full bg-emerald-600 text-white text-xs font-bold flex items-center justify-center shrink-0">✓</span>
+            <div><div class="text-xs font-black text-emerald-900">۳. ترجمه رسمی در دارالترجمه</div><div class="text-[10px] text-emerald-700 mt-0.5">دریافت از دارالترجمه — ۱۹ آذر ۱۴۰۵</div></div>
+          </div>
+          <div class="p-4 rounded-2xl bg-sky-50 border-2 border-skybrand-500 flex items-start gap-3">
+            <span class="w-6 h-6 rounded-full bg-skybrand-500 text-white text-xs font-bold flex items-center justify-center shrink-0">۴</span>
+            <div><div class="text-xs font-black text-brand-900">۴. تکمیل فرم و اخذ وقت سفارت</div><div class="text-[10px] text-brand-700 mt-0.5">در حال انجام توسط کارشناس</div></div>
+          </div>
+          <div class="p-4 rounded-2xl bg-slate-50 border border-slate-200 flex items-start gap-3 opacity-65">
+            <span class="w-6 h-6 rounded-full bg-slate-300 text-slate-600 text-xs font-bold flex items-center justify-center shrink-0">۵</span>
+            <div><div class="text-xs font-bold text-slate-700">۵. انگشت‌نگاری و تحویل پرونده</div><div class="text-[10px] text-slate-500 mt-0.5">در انتظار مرحله قبل</div></div>
+          </div>
+          <div class="p-4 rounded-2xl bg-slate-50 border border-slate-200 flex items-start gap-3 opacity-65">
+            <span class="w-6 h-6 rounded-full bg-slate-300 text-slate-600 text-xs font-bold flex items-center justify-center shrink-0">۶</span>
+            <div><div class="text-xs font-bold text-slate-700">۶. بررسی سفارت و دریافت پاسخ</div><div class="text-[10px] text-slate-500 mt-0.5">در انتظار مرحله قبل</div></div>
+          </div>
+        </div>
+
+        <p class="text-[11px] text-slate-500 text-center">
+          در نسخه متصل به CRM، هر بار کارشناس در پنل داخلی تیک مرحله‌ای را بزند، وضعیت اینجا به‌صورت خودکار برای مشتری آپدیت می‌شود.
+        </p>
+      </div>
+    </div>
+  </main>
+
+  <script>
+    function showStatus() {
+      const v = document.getElementById('codeInput').value.trim();
+      if (!v) return;
+      document.getElementById('statusBox').classList.remove('hidden');
+    }
+  </script>
+</body>
+</html>

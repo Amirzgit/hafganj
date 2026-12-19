@@ -1,0 +1,153 @@
+<!DOCTYPE html>
+<html lang="fa" dir="rtl" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>باشگاه هفت گنج جهان | جدول گردشگری هفتگی و جایزه</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Vazirmatn:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          fontFamily: { sans: ['Vazirmatn', 'system-ui', 'sans-serif'] },
+          colors: {
+            brand: { 950: '#06152D', 900: '#0B234A', 800: '#10346B', 700: '#003399' },
+            skybrand: { 300: '#7DD3FC', 400: '#38BDF8', 500: '#00A3E0', 600: '#0284C7' },
+            gold: { 400: '#FBBF24', 500: '#F59E0B', 600: '#D97706' }
+          }
+        }
+      }
+    }
+  </script>
+</head>
+<body class="bg-[#F5F8FC] text-slate-900 antialiased">
+
+  <header class="sticky top-0 z-40 bg-white/95 backdrop-blur-xl border-b border-slate-200/80 shadow-sm">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 flex items-center justify-between h-20">
+      <a href="index.html" class="flex items-center gap-2.5 shrink-0">
+        <img src="https://haftganj.com/wp-content/uploads/2026/02/cropped-haftganj-logo1.webp" alt="ستاره هفت گنج" class="h-10 w-auto object-contain" onerror="this.outerHTML='<span class=\'text-lg font-black text-brand-700\'>ستاره هفت گنج</span>'" />
+      </a>
+      <nav class="hidden md:flex items-center gap-6 text-[13px] font-bold text-slate-700">
+        <a href="index.html" class="hover:text-brand-700">صفحه اصلی</a>
+        <a href="rejection.html" class="hover:text-brand-700">بررسی ریجکتی</a>
+        <a href="club.html" class="text-brand-700 border-b-2 border-brand-700 pb-1">باشگاه هفت گنج</a>
+        <a href="portal.html" class="hover:text-brand-700">پنل مشتریان</a>
+      </nav>
+      <a href="tel:02188178219" class="px-4 py-2 rounded-xl bg-brand-700 text-white text-xs font-bold" dir="ltr">021-88178219</a>
+    </div>
+  </header>
+
+  <main class="max-w-6xl mx-auto px-4 sm:px-6 py-12 lg:py-16">
+    <div class="flex flex-col md:flex-row md:items-end justify-between gap-4 mb-10">
+      <div>
+        <span class="px-3 py-1 rounded-full bg-gold-500/15 text-gold-600 text-xs font-extrabold">باشگاه کاشفان و جهانگردان</span>
+        <h1 class="text-2xl sm:text-3xl font-black text-brand-900 mt-2">جدول گردشگری هفتگی هفت گنج</h1>
+        <p class="text-xs sm:text-sm text-slate-600 mt-1">هر هفته یک جدول تازه درباره کشورها، فرهنگ، غذا و جاذبه‌های دنیا — کشف کن، بازی کن، جایزه بگیر.</p>
+      </div>
+      <div class="flex items-center gap-2">
+        <a href="#" class="px-3.5 py-2 rounded-xl bg-white border border-slate-200 hover:border-pink-400 text-xs font-bold text-slate-700">اینستاگرام</a>
+        <a href="#" class="px-3.5 py-2 rounded-xl bg-white border border-slate-200 hover:border-sky-400 text-xs font-bold text-slate-700">تلگرام</a>
+        <a href="#" class="px-3.5 py-2 rounded-xl bg-white border border-slate-200 hover:border-emerald-400 text-xs font-bold text-slate-700">واتساپ</a>
+      </div>
+    </div>
+
+    <div class="grid lg:grid-cols-12 gap-6 items-start">
+      <!-- جدول سوالات -->
+      <div class="lg:col-span-8 bg-white rounded-[28px] p-6 sm:p-8 border border-slate-200 shadow-xl">
+        <div class="flex items-center justify-between pb-4 mb-5 border-b border-slate-100">
+          <div>
+            <h2 class="text-base font-black text-brand-900">جدول شماره ۱ (به‌روزرسانی هفتگی)</h2>
+            <p class="text-[11px] text-slate-500 mt-0.5">پاسخ درست را تیک بزنید؛ زمان پاسخ‌گویی کمتر از ۱ دقیقه است.</p>
+          </div>
+          <span id="quizProgressBadge" class="px-3 py-1 rounded-full bg-brand-700/10 text-brand-700 text-xs font-extrabold whitespace-nowrap">۰ از ۷ پاسخ</span>
+        </div>
+
+        <div id="quizContainer" class="space-y-4"></div>
+
+        <div class="mt-6 pt-5 border-t border-slate-100 flex flex-col sm:flex-row gap-3">
+          <input id="quizPhone" type="tel" placeholder="شماره موبایل برای ثبت امتیاز و ارسال کد بلیط (0912...)" dir="ltr" class="flex-1 rounded-xl border border-slate-200 bg-slate-50 px-4 py-3 text-xs text-right focus:border-brand-700 focus:bg-white focus:outline-none">
+          <button type="button" onclick="submitQuiz()" class="px-6 py-3 rounded-xl bg-brand-700 hover:bg-brand-800 text-white text-xs font-black transition whitespace-nowrap">
+            ثبت پاسخ‌ها و دریافت امتیاز
+          </button>
+        </div>
+
+        <div id="quizResultBox" class="hidden mt-4 p-4 rounded-2xl bg-sky-50 border border-sky-200 text-xs text-brand-900 space-y-1.5"></div>
+      </div>
+
+      <!-- راهنمای بلیط‌های طلایی و نقره‌ای -->
+      <div class="lg:col-span-4 space-y-4">
+        <div class="rounded-3xl p-6 bg-gradient-to-br from-brand-900 to-brand-700 text-white shadow-xl space-y-3 border border-gold-400/30">
+          <div class="flex items-center justify-between">
+            <span class="px-2.5 py-1 rounded-full bg-gold-500 text-brand-950 text-[10px] font-black">بلیط طلایی</span>
+            <span class="text-xs font-bold text-gold-400">ماهانه ۱ برنده</span>
+          </div>
+          <h3 class="text-lg font-black">یک بلیط هواپیمای رایگان</h3>
+          <p class="text-xs text-slate-300 leading-6">هر ماه برای یک نفر (فقط ویژه بلیط هواپیما). همچنین بلیط‌های تخفیف ۵۰٪ و ۳۰٪ برای نفرات برتر در نظر گرفته شده است.</p>
+        </div>
+
+        <div class="rounded-3xl p-6 bg-white border border-slate-200 shadow-sm space-y-3">
+          <div class="flex items-center justify-between">
+            <span class="px-2.5 py-1 rounded-full bg-slate-200 text-slate-800 text-[10px] font-black">بلیط نقره‌ای</span>
+            <span class="text-xs font-bold text-brand-700">هفتگی ۳ برنده</span>
+          </div>
+          <h3 class="text-lg font-black text-brand-900">یک ساعت مشاوره رایگان</h3>
+          <p class="text-xs text-slate-600 leading-6">قابل استفاده به‌صورت حضوری، آنلاین تصویری یا تلفنی با کارشناسان ارشد هفت گنج.</p>
+          <div class="p-3 rounded-xl bg-amber-50 border border-amber-200 text-[11px] font-extrabold text-amber-800 text-center">
+            هر ۷ بلیط نقره‌ای = ۱ بلیط طلایی هواپیما
+          </div>
+        </div>
+
+        <div class="rounded-2xl p-4 bg-white border border-slate-200 text-[11px] text-slate-600 leading-6">
+          اطلاع‌رسانی جدول‌های جدید و اعلام شفاف برندگان در <strong>اینستاگرام و کانال تلگرام هفت گنج</strong> انجام می‌شود.
+        </div>
+      </div>
+    </div>
+  </main>
+
+  <script>
+    const quizQuestions = [
+      { q: '۱. برج ایفل در کدام شهر قرار دارد؟', options: ['پاریس', 'لیون', 'میلان', 'مادرید'], ans: 0 },
+      { q: '۲. سرزمین آفتاب تابان کدام کشور است؟', options: ['چین', 'کره جنوبی', 'ژاپن', 'تایلند'], ans: 2 },
+      { q: '۳. زادگاه پیتزا کدام کشور است؟', options: ['یونان', 'ایتالیا', 'اسپانیا', 'فرانسه'], ans: 1 },
+      { q: '۴. پایتخت یونان چیست؟', options: ['رم', 'آتن', 'لیسبون', 'سانتورینی'], ans: 1 },
+      { q: '۵. اهرام جیزه در کدام کشور قرار دارند؟', options: ['مراکش', 'اردن', 'مصر', 'تونس'], ans: 2 },
+      { q: '۶. شهر بارسلونا در کدام کشور است؟', options: ['پرتغال', 'اسپانیا', 'ایتالیا', 'فرانسه'], ans: 1 },
+      { q: '۷. کدام کشور به گل لاله و آسیاب بادی معروف است؟', options: ['بلژیک', 'سوئیس', 'اتریش', 'هلند'], ans: 3 },
+    ];
+
+    const c = document.getElementById('quizContainer');
+    quizQuestions.forEach((item, idx) => {
+      const opts = item.options.map((opt, oIdx) => `
+        <label class="cursor-pointer">
+          <input type="radio" name="q_${idx}" value="${oIdx}" class="peer sr-only" onchange="updateProgress()">
+          <div class="py-2.5 px-3 rounded-xl border border-slate-200 bg-slate-50 text-center text-xs font-semibold text-slate-700 peer-checked:border-emerald-600 peer-checked:bg-emerald-50 peer-checked:text-emerald-800 transition">${opt}</div>
+        </label>`).join('');
+      c.innerHTML += `<div class="p-4 rounded-2xl border border-slate-100 bg-white space-y-2.5"><div class="text-xs sm:text-sm font-bold text-brand-900">${item.q}</div><div class="grid grid-cols-2 sm:grid-cols-4 gap-2">${opts}</div></div>`;
+    });
+
+    function updateProgress() {
+      let n = 0;
+      for (let i = 0; i < quizQuestions.length; i++) if (document.querySelector(`input[name="q_${i}"]:checked`)) n++;
+      document.getElementById('quizProgressBadge').textContent = `${n} از ۷ پاسخ`;
+    }
+
+    function submitQuiz() {
+      const phone = document.getElementById('quizPhone').value.trim();
+      if (!phone || phone.length < 10) { alert('لطفاً شماره موبایل معتبر خود را وارد کنید.'); return; }
+      let score = 0;
+      quizQuestions.forEach((item, i) => {
+        const ch = document.querySelector(`input[name="q_${i}"]:checked`);
+        if (ch && parseInt(ch.value, 10) === item.ans) score++;
+      });
+      const box = document.getElementById('quizResultBox');
+      box.classList.remove('hidden');
+      box.innerHTML = score === 7
+        ? `<strong class="text-emerald-700 text-sm">عالی! امتیاز کامل (${score} از ۷) گرفتید.</strong><p>شما وارد قرعه‌کشی هفتگی <strong>بلیط نقره‌ای</strong> و ماهانه <strong>بلیط طلایی هواپیما</strong> شدید. کد تایید به ${phone} پیامک می‌شود.</p>`
+        : `<strong class="text-brand-700 text-sm">امتیاز شما: ${score} از ۷ پاسخ صحیح</strong><p>مشارکت شما برای شماره ${phone} ثبت شد. منتظر جدول هفته آینده در اینستاگرام و تلگرام باشید.</p>`;
+    }
+  </script>
+</body>
+</html>

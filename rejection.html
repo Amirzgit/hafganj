@@ -1,0 +1,140 @@
+<!DOCTYPE html>
+<html lang="fa" dir="rtl" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>بررسی تخصصی ریجکتی ویزا | آژانس ستاره هفت گنج</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Vazirmatn:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          fontFamily: { sans: ['Vazirmatn', 'system-ui', 'sans-serif'] },
+          colors: {
+            brand: { 950: '#06152D', 900: '#0B234A', 800: '#10346B', 700: '#003399' },
+            skybrand: { 300: '#7DD3FC', 400: '#38BDF8', 500: '#00A3E0', 600: '#0284C7' },
+          }
+        }
+      }
+    }
+  </script>
+</head>
+<body class="bg-[#F5F8FC] text-slate-900 antialiased">
+
+  <!-- هدر یکپارچه -->
+  <header class="sticky top-0 z-40 bg-white/95 backdrop-blur-xl border-b border-slate-200/80 shadow-sm">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 flex items-center justify-between h-20">
+      <a href="index.html" class="flex items-center gap-2.5 shrink-0">
+        <img src="https://haftganj.com/wp-content/uploads/2026/02/cropped-haftganj-logo1.webp" alt="ستاره هفت گنج" class="h-10 w-auto object-contain" onerror="this.outerHTML='<span class=\'text-lg font-black text-brand-700\'>ستاره هفت گنج</span>'" />
+      </a>
+      <nav class="hidden md:flex items-center gap-6 text-[13px] font-bold text-slate-700">
+        <a href="index.html" class="hover:text-brand-700">صفحه اصلی</a>
+        <a href="rejection.html" class="text-rose-700 border-b-2 border-rose-600 pb-1">بررسی ریجکتی</a>
+        <a href="club.html" class="hover:text-brand-700">باشگاه هفت گنج</a>
+        <a href="portal.html" class="hover:text-brand-700">پنل مشتریان</a>
+      </nav>
+      <a href="tel:02188178219" class="px-4 py-2 rounded-xl bg-brand-700 text-white text-xs font-bold" dir="ltr">021-88178219</a>
+    </div>
+  </header>
+
+  <main class="max-w-4xl mx-auto px-4 sm:px-6 py-12 lg:py-16">
+    <div class="text-center max-w-2xl mx-auto mb-10">
+      <span class="px-3 py-1 rounded-full bg-rose-100 text-rose-700 text-xs font-extrabold">دپارتمان تخصصی رفع ریجکتی ستاره هفت گنج</span>
+      <h1 class="text-2xl sm:text-3xl font-black text-brand-900 mt-3">فرم بررسی تخصصی ریجکتی و بارگذاری مدارک</h1>
+      <p class="text-xs sm:text-sm text-slate-600 mt-2 leading-7">
+        اگر قبلاً از سفارت‌های شینگن، کانادا، انگلیس یا استرالیا ریجکت شده‌اید، بندهای اعلام‌شده در نامه ریجکتی را انتخاب کنید و در صورت دسترسی، تصویر نامه را آپلود نمایید.
+      </p>
+    </div>
+
+    <form id="rejectionForm" class="bg-white rounded-[28px] p-6 sm:p-9 border border-slate-200/90 shadow-xl space-y-6">
+      <div class="grid sm:grid-cols-2 gap-4">
+        <div>
+          <label class="block text-xs font-bold text-slate-700 mb-1.5">نام و نام خانوادگی</label>
+          <input type="text" required placeholder="نام کامل متقاضی" class="w-full rounded-xl border border-slate-200 bg-slate-50 px-3.5 py-2.5 text-xs focus:border-brand-700 focus:bg-white focus:outline-none">
+        </div>
+        <div>
+          <label class="block text-xs font-bold text-slate-700 mb-1.5">شماره تماس</label>
+          <input type="tel" required placeholder="0912XXXXXXX" dir="ltr" class="w-full rounded-xl border border-slate-200 bg-slate-50 px-3.5 py-2.5 text-xs text-right focus:border-brand-700 focus:bg-white focus:outline-none">
+        </div>
+        <div>
+          <label class="block text-xs font-bold text-slate-700 mb-1.5">کشور ریجکت‌کننده</label>
+          <select class="w-full rounded-xl border border-slate-200 bg-slate-50 px-3.5 py-2.5 text-xs font-semibold">
+            <option>آلمان (شینگن)</option>
+            <option>فرانسه (شینگن)</option>
+            <option>ایتالیا (شینگن)</option>
+            <option>سایر کشورهای شینگن</option>
+            <option>کانادا</option>
+            <option>انگلیس (UK)</option>
+            <option>استرالیا</option>
+          </select>
+        </div>
+        <div>
+          <label class="block text-xs font-bold text-slate-700 mb-1.5">تاریخ تقریبی ریجکتی</label>
+          <select class="w-full rounded-xl border border-slate-200 bg-slate-50 px-3.5 py-2.5 text-xs font-semibold">
+            <option>کمتر از ۳ ماه پیش</option>
+            <option>۳ تا ۶ ماه پیش</option>
+            <option>۶ ماه تا ۱ سال پیش</option>
+            <option>بیش از ۱ سال پیش</option>
+          </select>
+        </div>
+      </div>
+
+      <!-- بندهای ۱ تا ۱۳ -->
+      <div>
+        <label class="block text-xs font-extrabold text-brand-900 mb-2.5">بندهای درج‌شده در نامه ریجکتی (قابل انتخاب چندگزینه‌ای):</label>
+        <div id="clausesGrid" class="grid grid-cols-3 sm:grid-cols-5 md:grid-cols-7 gap-2"></div>
+        <p class="text-[11px] text-slate-500 mt-2">
+          رایج‌ترین بندها: بند ۲ (توجیه هدف سفر)، بند ۳ (تمکن مالی)، بند ۱۰ (اطلاعات غیرقابل‌اعتماد)، بند ۱۳ (تردید در بازگشت).
+        </p>
+      </div>
+
+      <!-- پنل آپلود مدارک -->
+      <div>
+        <label class="block text-xs font-extrabold text-brand-900 mb-2">بارگذاری تصویر نامه ریجکتی یا مدارک پرونده (اختیاری)</label>
+        <label class="flex flex-col items-center justify-center w-full h-32 border-2 border-dashed border-slate-300 hover:border-brand-700 rounded-2xl bg-slate-50 cursor-pointer transition">
+          <input id="docUpload" type="file" multiple accept=".pdf,.jpg,.jpeg,.png" class="sr-only">
+          <svg class="w-8 h-8 text-skybrand-500 mb-1.5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M7 16a4 4 0 01-.88-7.903A5 5 0 1115.9 6L16 6a5 5 0 011 9.9M15 13l-3-3m0 0l-3 3m3-3v12"/></svg>
+          <span id="uploadStatus" class="text-xs font-bold text-slate-700">برای انتخاب فایل کلیک کنید (PDF، JPG، PNG)</span>
+          <span class="text-[10px] text-slate-400 mt-1">اگر مدارک فعلاً در دسترس نیست، می‌توانید بدون آپلود فرم را ثبت کنید.</span>
+        </label>
+      </div>
+
+      <div>
+        <label class="block text-xs font-bold text-slate-700 mb-1.5">توضیحات تکمیلی (اختیاری)</label>
+        <textarea rows="3" placeholder="توضیح مختصر درباره اقدام قبلی..." class="w-full rounded-xl border border-slate-200 bg-slate-50 px-3.5 py-2.5 text-xs focus:border-brand-700 focus:bg-white focus:outline-none"></textarea>
+      </div>
+
+      <button type="submit" class="w-full py-3.5 rounded-2xl bg-brand-700 hover:bg-brand-800 text-white text-sm font-black shadow-lg transition">
+        ثبت پرونده جهت بررسی تخصصی کارشناسان ریجکتی
+      </button>
+    </form>
+
+    <div id="rejSuccess" class="hidden mt-6 p-7 rounded-3xl bg-emerald-50 border border-emerald-200 text-center space-y-3">
+      <div class="text-lg font-black text-emerald-800">✓ پرونده ریجکتی شما با موفقیت ثبت شد</div>
+      <p class="text-xs text-emerald-700">کد پیگیری شما: <strong class="font-mono bg-white px-3 py-1 rounded-lg border border-emerald-200" dir="ltr">HG-REJ-1405</strong></p>
+      <p class="text-xs text-slate-600">کارشناس ارشد پس از بررسی بندهای انتخابی و مدارک، جهت مشاوره با شما تماس می‌گیرد.</p>
+      <a href="index.html" class="inline-block mt-2 px-5 py-2.5 rounded-xl bg-brand-700 text-white text-xs font-bold">بازگشت به صفحه اصلی</a>
+    </div>
+  </main>
+
+  <script>
+    const grid = document.getElementById('clausesGrid');
+    for (let i = 1; i <= 13; i++) {
+      grid.innerHTML += `
+        <label class="cursor-pointer">
+          <input type="checkbox" name="clause" value="${i}" class="peer sr-only">
+          <div class="py-2.5 px-2 rounded-xl border border-slate-200 bg-slate-50 text-center text-xs font-bold text-slate-700 peer-checked:border-rose-600 peer-checked:bg-rose-600 peer-checked:text-white transition">بند ${i}</div>
+        </label>`;
+    }
+    document.getElementById('docUpload').addEventListener('change', (e) => {
+      document.getElementById('uploadStatus').textContent = e.target.files.length > 0 ? `✓ ${e.target.files.length} فایل انتخاب شد` : 'برای انتخاب فایل کلیک کنید (PDF، JPG، PNG)';
+    });
+    document.getElementById('rejectionForm').addEventListener('submit', (e) => {
+      e.preventDefault(); e.target.classList.add('hidden'); document.getElementById('rejSuccess').classList.remove('hidden');
+    });
+  </script>
+</body>
+</html>
